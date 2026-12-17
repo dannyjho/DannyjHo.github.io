@@ -313,8 +313,21 @@
     </div>
   </section>
 
+  <section id="projects">
+    <div class="section-head"><span class="idx">02</span><h2 data-i18n="secProjects"></h2></div>
+
+    <div class="job">
+      <div class="job-meta"><span class="range">2026.12 — <span data-i18n="live"></span></span><span data-i18n="proj1role"></span></div>
+      <div class="job-content">
+        <div class="job-title"><a href="https://mangongart.com" target="_blank" rel="noopener">mangongart.com ↗</a></div>
+        <div class="job-org" data-i18n="proj1org"></div>
+        <ul data-i18n-html="proj1list"></ul>
+      </div>
+    </div>
+  </section>
+
   <section id="skills">
-    <div class="section-head"><span class="idx">02</span><h2 data-i18n="secSkills"></h2></div>
+    <div class="section-head"><span class="idx">03</span><h2 data-i18n="secSkills"></h2></div>
 
     <div class="skill-group">
       <h3 data-i18n="skillBackend"></h3>
@@ -339,7 +352,7 @@
     <div class="skill-group">
       <h3 data-i18n="skillInfra"></h3>
       <div class="tag-row">
-        <span class="tag">Docker</span><span class="tag">GitLab CI/CD</span><span class="tag">Drone CI</span>
+        <span class="tag">Docker</span><span class="tag">Proxmox VE</span><span class="tag">Cloudflare Tunnel</span><span class="tag">GitLab CI/CD</span><span class="tag">Drone CI</span>
         <span class="tag">Ansible</span><span class="tag">Git Flow</span>
       </div>
     </div>
@@ -352,7 +365,7 @@
   </section>
 
   <section id="education">
-    <div class="section-head"><span class="idx">03</span><h2 data-i18n="secEdu"></h2></div>
+    <div class="section-head"><span class="idx">04</span><h2 data-i18n="secEdu"></h2></div>
     <div class="edu-row">
       <div>
         <div class="school" data-i18n="school"></div>
@@ -379,7 +392,7 @@ const T = {
     location: "Dali District, Taichung",
     present: "Present",
     secExp: "Work Experience",
-    job1dur: "5m",
+    job1dur: "9m",
     job1title: "Backend Engineer",
     job1org: "RexLite (瑞司智慧整合股份有限公司)",
     job1list: `
@@ -413,6 +426,16 @@ const T = {
       <li>Performed packet-level analysis (<b>Wireshark</b>) to verify front-/back-end data integrity across platforms.</li>
       <li>Built automated test scripts (<b>Selenium</b>) supporting regression coverage.</li>
     `,
+    secProjects: "Projects",
+    live: "Live",
+    proj1role: "Solo build",
+    proj1org: "慢工金工工作室 — official site & booking system",
+    proj1list: `
+      <li>Rebuilt the studio's site from scratch to replace WordPress — <b>Spring Boot</b> backend + <b>Nuxt</b> frontend, PostgreSQL; cut over on the same domain in a single launch.</li>
+      <li>Appointment <b>booking system</b> with an admin backend for services, customers, and bookings, plus product showcase, repair-story, and knowledge pages.</li>
+      <li>Self-hosted on a <b>Proxmox</b> LXC behind <b>Cloudflare Tunnel</b> — no public inbound ports; containerized for easy host migration.</li>
+      <li><b>GitLab CI</b> auto-deploy: staging on push, production on tag, secrets injected via CI variables.</li>
+    `,
     secSkills: "Skills",
     skillBackend: "Backend / Language",
     skillData: "Data / Messaging",
@@ -423,7 +446,7 @@ const T = {
     secEdu: "Education",
     school: "National Kaohsiung University of Applied Sciences",
     degree: "B.S., Information Management",
-    footerText: "Last updated 2026.07 · Built with intent, not a template"
+    footerText: "Last updated 2026.12 · Built with intent, not a template"
   },
   zh: {
     badge: "開放合作機會",
@@ -436,7 +459,7 @@ const T = {
     location: "台中市大里區",
     present: "Present",
     secExp: "Work Experience",
-    job1dur: "5m",
+    job1dur: "9m",
     job1title: "後端工程師",
     job1org: "瑞司智慧整合股份有限公司(RexLite)",
     job1list: `
@@ -470,6 +493,16 @@ const T = {
       <li>利用 <b>Wireshark</b> 進行封包擷取與分析，驗證前後端交互資料正確性，提升跨層級問題排查效率。</li>
       <li>使用 <b>Selenium</b> 建置自動化測試腳本，支援回歸測試與重複場景驗證。</li>
     `,
+    secProjects: "專案",
+    live: "上線中",
+    proj1role: "獨立開發",
+    proj1org: "慢工金工工作室 — 官網與預約系統",
+    proj1list: `
+      <li>從零重寫工作室官網取代 WordPress，後端 <b>Spring Boot</b>、前端 <b>Nuxt</b>、資料庫 PostgreSQL，沿用原網域一次切換上線。</li>
+      <li>自建 <b>預約系統</b>與管理後台(服務、客戶、預約管理)，並包含作品展示、維修故事與知識頁面。</li>
+      <li>部署於自管 <b>Proxmox</b> LXC，透過 <b>Cloudflare Tunnel</b> 對外，不開放任何對外連入埠；全容器化以便日後搬遷主機。</li>
+      <li><b>GitLab CI</b> 自動部署：push 觸發 staging、打 tag 觸發 production，機敏設定經 CI variables 注入。</li>
+    `,
     secSkills: "專長",
     skillBackend: "後端 / 語言",
     skillData: "資料 / 通訊",
@@ -480,7 +513,7 @@ const T = {
     secEdu: "學歷",
     school: "國立高雄應用科技大學",
     degree: "資訊管理系・學士",
-    footerText: "最後更新 2026.07 · Built with intent, not a template"
+    footerText: "最後更新 2026.12 · Built with intent, not a template"
   }
 };
 
